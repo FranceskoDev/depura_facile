@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DEPURA FACILE💧</title>
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="images/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="images/favicon-32x32.png"
+    />
+    <link rel="apple-touch-icon" href="images/favicon-32x32.png" />
+    <link rel="shortcut icon" href="images/favicon-32x32.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Critical CSS */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Arial", sans-serif;
+      }
+      .summer-scene {
+        position: relative;
+        width: 100vw;
+        height: 100vh;
+        background: linear-gradient(to bottom, #87ceeb 0%, #b0e0e6 100%);
+      }
+      .page-content {
+        position: relative;
+        z-index: 10;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100vh;
+        overflow-y: auto;
+      }
+      .top-section,
+      .form-section,
+      .info-section {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+      }
+      .top-section {
+        flex: 1 1 40%;
+        justify-content: flex-start;
+        padding-left: 5%;
+        padding-right: 5%;
+        gap: 2rem;
+      }
+      .text-content {
+        flex: 0 1 450px;
+        text-align: left;
+        z-index: 1;
+      }
+      .image-content {
+        flex: 0 1 300px;
+        text-align: left;
+      }
+      .image-content img {
+        max-width: 100%;
+        height: auto;
+        transform: scale(1.1);
+        transform-origin: center left;
+      }
+      .text-content h1 {
+        font-size: 5rem;
+        color: #fdd835;
+      }
+      .text-content .subtitle {
+        font-size: 1.5rem;
+        color: #005a9c;
+      }
+      .text-content .subtitle span {
+        color: #3ee364; /* Verde Natura */
+      }
+      .text-content p {
+        font-size: 1.2rem;
+        color: #014a81;
+      }
+      .premium-btn {
+        background: linear-gradient(135deg, #fdd835 0%, #fbc02d 100%);
+        color: #005a9c;
+        border: none;
+        padding: 20px 50px;
+        font-size: 1.2rem;
+        border-radius: 50px;
+        cursor: pointer;
+      }
+      .form-section {
+        flex: 1 1 35%;
+        background: rgba(255, 255, 255, 0.2);
+      }
+      .info-section {
+        flex: 1 1 25%;
+        background: rgba(0, 90, 156, 0.1);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="styles.css"
+      media="print"
+      onload="this.media='all'"
+    />
+    <link
+      rel="stylesheet"
+      href="form/form-styles.css"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link rel="stylesheet" href="styles.css" />
+      <link rel="stylesheet" href="form/form-styles.css" />
+    </noscript>
+    <!-- Meta Pixel Code -->
+    <script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "https://connect.facebook.net/en_US/fbevents.js"
+      );
+      fbq("init", "1080154843474410");
+      fbq("track", "PageView");
+    </script>
+    <noscript
+      ><img
+        height="1"
+        width="1"
+        style="display: none"
+        src="https://www.facebook.com/tr?id=1080154843474410&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+    <!-- TikTok Pixel Code Start -->
+    <script>
+      !(function (w, d, t) {
+        w.TiktokAnalyticsObject = t;
+        var ttq = (w[t] = w[t] || []);
+        (ttq.methods = [
+          "page",
+          "track",
+          "identify",
+          "instances",
+          "debug",
+          "on",
+          "off",
+          "once",
+          "ready",
+          "alias",
+          "group",
+          "enableCookie",
+          "disableCookie",
+          "holdConsent",
+          "revokeConsent",
+          "grantConsent",
+        ]),
+          (ttq.setAndDefer = function (t, e) {
+            t[e] = function () {
+              t.push([e].concat(Array.prototype.slice.call(arguments, 0)));
+            };
+          });
+        for (var i = 0; i < ttq.methods.length; i++)
+          ttq.setAndDefer(ttq, ttq.methods[i]);
+        (ttq.instance = function (t) {
+          for (var e = ttq._i[t] || [], n = 0; n < ttq.methods.length; n++)
+            ttq.setAndDefer(e, ttq.methods[n]);
+          return e;
+        }),
+          (ttq.load = function (e, n) {
+            var r = "https://analytics.tiktok.com/i18n/pixel/events.js",
+              o = n && n.partner;
+            (ttq._i = ttq._i || {}),
+              (ttq._i[e] = []),
+              (ttq._i[e]._u = r),
+              (ttq._t = ttq._t || {}),
+              (ttq._t[e] = +new Date()),
+              (ttq._o = ttq._o || {}),
+              (ttq._o[e] = n || {});
+            n = document.createElement("script");
+            (n.type = "text/javascript"),
+              (n.async = !0),
+              (n.src = r + "?sdkid=" + e + "&lib=" + t);
+            e = document.getElementsByTagName("script")[0];
+            e.parentNode.insertBefore(n, e);
+          });
+
+        ttq.load("D3D67GJC77U65TC5PJT0");
+        ttq.page();
+      })(window, document, "ttq");
+    </script>
+    <!-- TikTok Pixel Code End -->
+  </head>
+  <body>
+    <div class="summer-scene">
+      <main class="page-content">
+        <section class="top-section">
+          <div class="top-section-container">
+            <div class="text-content">
+              <div class="logo-container">
+                <img
+                  src="Images/logo_depura_facile.png"
+                  alt="Logo Depura Facile"
+                  class="company-logo"
+                />
+              </div>
+              <p style="margin-bottom: 0.1rem; line-height: 1.2">
+                <strong
+                  >Confronta i migliori depuratori disponibili nella tua zona e
+                  scopri subito quello più adatto alla tua casa e alle tue
+                  esigenze.</strong
+                >
+                <br /><br />
+                Non vendiamo depuratori: ti aiutiamo a scegliere l'impianto
+                migliore e a ottenerlo gratis, pagando solo la manutenzione a
+                partire da <strong>14,90 € al mese.</strong> <br /><br />
+                <strong
+                  >👉 Risparmia tempo, evita errori e trova l'offerta più
+                  conveniente senza alcun impegno!</strong
+                >
+              </p>
+              <button class="premium-btn">Scopri l'Offerta</button>
+            </div>
+            <div class="image-content">
+              <img src="Images/bicchiere.png" alt="Bicchiere d'acqua fresca" />
+            </div>
+          </div>
+        </section>
+
+        <section id="lifestyle-section">
+          <h2>Vantaggi nel possedere un depuratore a osmosi inversa</h2>
+          <div class="carousel-container">
+            <div class="carousel-viewport">
+              <div class="carousel-track">
+                <div class="carousel-slide">
+                  <img
+                    src="Images/tipo_di_acqua.png"
+                    alt="Tipologie di acqua"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img src="Images/peso.png" alt="Niente più pesi" />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="Images/sapori_cucina.png"
+                    alt="Migliori sapori in cucina"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="Images/metalli_pesanti.png"
+                    alt="Niente metalli pesanti"
+                  />
+                </div>
+                <!-- Slide duplicata per effetto infinito -->
+                <div class="carousel-slide carousel-slide-clone">
+                  <img
+                    src="Images/tipo_di_acqua.png"
+                    alt="Tipologie di acqua"
+                  />
+                </div>
+              </div>
+            </div>
+            <button class="carousel-btn carousel-btn-prev">‹</button>
+            <button class="carousel-btn carousel-btn-next">›</button>
+          </div>
+          <div class="carousel-indicators">
+            <button
+              class="indicator active"
+              data-slide="0"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              class="indicator"
+              data-slide="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              class="indicator"
+              data-slide="2"
+              aria-label="Slide 3"
+            ></button>
+            <button
+              class="indicator"
+              data-slide="3"
+              aria-label="Slide 4"
+            ></button>
+          </div>
+        </section>
+
+        <section class="osmosis-section">
+          <h2>
+            Cos'è l'Osmosi Inversa e Perché È la Soluzione Ideale per la Tua
+            Acqua
+          </h2>
+          <div class="osmosis-content">
+            <img
+              src="Images/osmosi.jpg"
+              alt="Sistema di osmosi inversa"
+              class="osmosis-image"
+            />
+            <div class="osmosis-text">
+              <p>
+                L'osmosi inversa è una tecnologia avanzata di filtrazione che
+                consente di ottenere acqua pura, leggera e sicura direttamente
+                dal rubinetto. Si basa su un principio semplice ma estremamente
+                efficace: grazie a una membrana semipermeabile, l'acqua viene
+                spinta sotto pressione, separando e trattenendo contaminanti,
+                sali, calcare, metalli pesanti, nitrati, pesticidi e batteri,
+                lasciando passare solo le molecole d'acqua.
+              </p>
+              <div class="osmosis-process">
+                <h3>🔬 Come Funziona</h3>
+                <ul>
+                  <li>
+                    L'acqua entra nel depuratore e passa attraverso prefiltri
+                    che rimuovono impurità grossolane.
+                  </li>
+                  <li>
+                    La membrana osmotica trattiene fino al 99% delle sostanze
+                    indesiderate.
+                  </li>
+                  <li>
+                    Il risultato? Un'acqua cristallina, pronta da bere e
+                    perfetta per cucinare.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="verification-section">
+          <h2 class="verification-title">
+            Effettuiamo verifiche costanti e sicure per un'acqua pura
+          </h2>
+          <div class="verification-grid">
+            <div class="verification-item">
+              <img
+                src="Images/Collaudo_filtri_acqua_ICONA.png"
+                alt="Icona Collaudo Filtri"
+                class="verification-icon"
+              />
+              <h3>Collaudo filtri acqua</h3>
+              <img
+                src="Images/Collaudo_filtri_acqua.jpg"
+                alt="Collaudo Filtri Acqua"
+                class="verification-image"
+                loading="lazy"
+              />
+              <p>
+                Il banco di collaudo automatizzato viene utilizzato per
+                verificare il corretto assemblaggio e la tenuta di ciascun
+                filtro in modo tale da garantire i migliori filtri possibili in
+                grado di rendere la vostra acqua più pura.
+              </p>
+            </div>
+            <div class="verification-item">
+              <img
+                src="Images/Test_durata_ICONA.png"
+                alt="Icona Test Durata"
+                class="verification-icon"
+              />
+              <h3>Test durata</h3>
+              <img
+                src="Images/Test_durata.jpg"
+                alt="Test Durata"
+                class="verification-image"
+                loading="lazy"
+              />
+              <p>
+                Il test di durata prevede l'accensione in continuo del
+                purificatore (24h su 24) per diversi giorni per controllare il
+                corretto funzionamento dei vari componenti anche in condizioni
+                di forte stress, garantendo comunque le migliori prestazioni.
+              </p>
+            </div>
+            <div class="verification-item">
+              <img
+                src="Images/Controllo_qualità_ICONA.png"
+                alt="Icona Controllo Qualità"
+                class="verification-icon"
+              />
+              <h3>Controllo qualità dell'impianto</h3>
+              <img
+                src="Images/Controllo_qualità.jpg"
+                alt="Controllo Qualità Impianto"
+                class="verification-image"
+                loading="lazy"
+              />
+              <p>
+                Le certificazioni (Certificazione Qualità ISO 9001,
+                Certificazione Ambientale ISO 14001, Certificazione Sicurezza
+                OHSAS 18001 e Certificazione Igienica UNI EN 1672-2)
+                garantiscono che la qualità dei prodotti DEPURA FACILE sia
+                all'altezza delle aspettative.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="stats-section">
+          <div class="stat-item">
+            <img
+              src="Images/12.800Kg.png"
+              alt="Icona Riciclo"
+              class="stat-icon"
+            />
+            <div class="stat-number">12.800Kg</div>
+            <p>
+              di plastica risparmiata dai nostri clienti DEPURA FACILE
+              eliminando l'utilizzo di bottiglie di plastica. 🌍🍾
+            </p>
+          </div>
+          <div class="stat-item">
+            <img
+              src="Images/2400.png"
+              alt="Icona Bicchiere"
+              class="stat-icon"
+            />
+            <div class="stat-number">2.400</div>
+            <p>
+              clienti soddisfatti che stanno utilizzando la nostra acqua
+              purificata per bere e cucinare. Senza contare i nostri amici
+              animali! 🐶
+            </p>
+          </div>
+          <div class="stat-item">
+            <img
+              src="Images/1.500.000L.png"
+              alt="Icona Onde"
+              class="stat-icon"
+            />
+            <div class="stat-number">1.500.000L</div>
+            <p>
+              oltre 1,5 milioni di litri di acqua purificata dai nostri impianti
+              installati sul territorio italiano. 💧
+            </p>
+          </div>
+        </section>
+
+        <section class="form-section" id="form-section">
+          <h2>Verifica la tua idoneità all'offerta</h2>
+          <div class="progress-bar-container">
+            <div class="progress-bar-track">
+              <div class="progress-bar"></div>
+            </div>
+            <div class="progress-percentage">0%</div>
+          </div>
+          <div class="form-container">
+            <button
+              type="button"
+              class="form-nav-arrow form-nav-prev desktop-nav"
+              aria-label="Domanda precedente"
+            >
+              <span>‹</span>
+            </button>
+            <form id="progressive-form">
+              <div class="form-step active-step" data-step="1">
+                <p class="form-question">
+                  Sei residente in Umbria o nel Lazio?
+                </p>
+                <div class="radio-group">
+                  <label
+                    ><input type="radio" name="region" value="si" /> Sì</label
+                  >
+                  <label
+                    ><input type="radio" name="region" value="no" /> No</label
+                  >
+                </div>
+              </div>
+              <div class="form-step" data-step="2">
+                <p class="form-question">Hai più di 25 anni?</p>
+                <div class="radio-group">
+                  <label><input type="radio" name="age" value="si" /> Sì</label>
+                  <label><input type="radio" name="age" value="no" /> No</label>
+                </div>
+              </div>
+              <div class="form-step" data-step="3">
+                <p class="form-question">Quante persone siete in casa?</p>
+                <div class="radio-group">
+                  <label
+                    ><input type="radio" name="people" value="2" /> 2</label
+                  >
+                  <label
+                    ><input type="radio" name="people" value="3" /> 3</label
+                  >
+                  <label
+                    ><input type="radio" name="people" value="4+" /> Da 4 in
+                    su</label
+                  >
+                </div>
+              </div>
+              <div class="form-step" data-step="4">
+                <p class="form-question">Bevi Acqua Naturale o Gassata?</p>
+                <div class="radio-group">
+                  <label
+                    ><input type="radio" name="water_type" value="naturale" />
+                    Naturale</label
+                  >
+                  <label
+                    ><input type="radio" name="water_type" value="gassata" />
+                    Gassata</label
+                  >
+                  <label
+                    ><input type="radio" name="water_type" value="entrambe" />
+                    Entrambe</label
+                  >
+                </div>
+              </div>
+              <div class="form-step" data-step="5">
+                <p class="form-question">
+                  Quante bottiglie d’acqua consumi al giorno?
+                </p>
+                <div class="radio-group">
+                  <label
+                    ><input type="radio" name="bottles" value="1" /> 1
+                    bottiglia</label
+                  >
+                  <label
+                    ><input type="radio" name="bottles" value="2" /> 2
+                    bottiglie</label
+                  >
+                  <label
+                    ><input type="radio" name="bottles" value="3+" /> Più di 3
+                    bottiglie</label
+                  >
+                </div>
+              </div>
+            </form>
+            <button
+              type="button"
+              class="form-nav-arrow form-nav-next desktop-nav"
+              aria-label="Domanda successiva"
+            >
+              <span>›</span>
+            </button>
+          </div>
+
+          <!-- Navigazione Mobile (sotto il form) -->
+          <div class="mobile-navigation">
+            <button
+              type="button"
+              class="form-nav-arrow form-nav-prev mobile-nav"
+              aria-label="Domanda precedente"
+            >
+              <span>‹</span>
+            </button>
+            <button
+              type="button"
+              class="form-nav-arrow form-nav-next mobile-nav"
+              aria-label="Domanda successiva"
+            >
+              <span>›</span>
+            </button>
+          </div>
+
+          <!-- Form di Contatto Finale (nascosto di default) -->
+          <div id="contact-form-container" class="hidden">
+            <div class="contact-image-column">
+              <img
+                src="Images/ragazza.png"
+                alt="Operatrice call center"
+                class="contact-operator-image"
+              />
+              <p class="contact-info-text">
+                Compila il form sottostante per essere contattato,
+                <strong>senza impegno</strong>, da una nostra operatrice: potrai
+                fare tutte le domande di cui hai bisogno.
+              </p>
+            </div>
+            <div class="contact-form-column">
+              <h2>Sei Idoneo all'offerta</h2>
+              <form id="final-contact-form">
+                <div class="form-group">
+                  <label for="name">Nome</label>
+                  <input type="text" id="name" name="name" required />
+                </div>
+                <div class="form-group">
+                  <label for="surname">Cognome</label>
+                  <input type="text" id="surname" name="surname" required />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Telefono</label>
+                  <input type="tel" id="phone" name="phone" required />
+                </div>
+                <div class="form-group">
+                  <label for="province">Provincia</label>
+                  <select id="province" name="province" required>
+                    <option value="" disabled selected>
+                      Seleziona la tua provincia
+                    </option>
+                    <option value="Perugia">Perugia</option>
+                    <option value="Terni">Terni</option>
+                    <option value="Roma">Roma</option>
+                    <option value="Frosinone">Frosinone</option>
+                    <option value="Latina">Latina</option>
+                    <option value="Rieti">Rieti</option>
+                    <option value="Viterbo">Viterbo</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="city">Città</label>
+                  <input type="text" id="city" name="city" required />
+                </div>
+                <div class="form-group">
+                  <label for="contact-time"
+                    >Quando vuoi essere contattato?</label
+                  >
+                  <select id="contact-time" name="contact_time" required>
+                    <option value="" disabled selected>
+                      Scegli una fascia oraria
+                    </option>
+                    <option value="mattina">Mattina</option>
+                    <option value="pomeriggio">Pomeriggio</option>
+                    <option value="sera">Sera</option>
+                  </select>
+                </div>
+                <div class="form-group-checkbox">
+                  <input type="checkbox" id="privacy" name="privacy" required />
+                  <label for="privacy"
+                    >Ho preso visione della
+                    <a href="privacy-policy.html" target="_blank"
+                      >Privacy Policy</a
+                    ></label
+                  >
+                </div>
+                <button type="submit" class="submit-btn">
+                  Ricevi informazioni senza impegno
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="form/form-config.js"></script>
+    <script src="form/form-logic.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
